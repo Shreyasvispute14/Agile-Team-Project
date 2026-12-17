@@ -1,4 +1,14 @@
 # Agile-Team-Project
-1) Created Repo Agile-Team-Project
-2) Also Created Readme file
-3) Made a new branch feature-login
+## Project Description
+This Project is developed as part of an Agile practical assignment to understand team collaboration and version control.
+## Team Members 
+- Keshav Parmar
+- sanskruti Dhumal 
+- Shreyas Vispute
+## Tools Used
+- GitHub
+- Agile Board
+- Markdown
+  ## Branching Strategy
+  - main: stable code
+  - feature branches: individual features
